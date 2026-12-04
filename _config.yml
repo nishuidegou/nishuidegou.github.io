@@ -18,6 +18,11 @@ comment_repo: nishuidegou/nishuidegou.github.io
 permalink: /:categories/:year/:month/:day/:title/
 
 markdown: kramdown
+
+# 保持直引号，避免行内数学 $y'$ 中的撇号被 smart quotes 转成 ’ 导致 MathJax 渲染失败
+kramdown:
+  smart_quotes: ["apos", "apos", "ldquo", "rdquo"]
+
 theme: minima
 
 plugins:
